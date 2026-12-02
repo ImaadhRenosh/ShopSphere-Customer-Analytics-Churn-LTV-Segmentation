@@ -1,5 +1,5 @@
 # University of Staffordshire (APIIT Sri Lanka) Bachelor of Artificial Intelligence Project:
-# COMP50059 Artificial Intelligence – Individual Assignment
+
 # ShopSphere Customer Analytics: Churn Prediction, Lifetime Value Regression & Customer Segmentation
 
 ## Table of Contents
